@@ -40,7 +40,7 @@ shares of land cover. Grass, gardens, roofs and water are not in the published m
 
 1. OpenStreetMap ways in a 2 km box centred on -12.3685, 130.877 (database at 2026-11-27T21:21:21Z): car parks, parks and
    grass, woods and scrub, water and buildings. Open car parks are `amenity=parking` that are not multi-storey,
-   underground or on a roof. The largest named ones are Charles Darwin University's: Yellow C Carpark (Free) (0.56 ha), Blue F Carpark (0.51 ha), Green B Carpark (0.35 ha), Purple A Carpark (0.32 ha).
+   underground or on a roof. The largest with names in the map: Yellow C Carpark (Free) (0.56 ha), Blue F Carpark (0.51 ha), Green B Carpark (0.35 ha), Purple A Carpark (0.32 ha).
 2. In Plotlay's Data layers, Analyse, "What if the ground changed?": the land cover from OpenStreetMap, heat hexagons of
    100 m, every open car park picked and given trees over 40% of it, kept as a design option.
 3. Each hexagon's shares of trees and of paved and bare ground (overlaps counted once, the shape on top first), and
