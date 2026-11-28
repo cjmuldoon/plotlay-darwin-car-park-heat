@@ -32,6 +32,7 @@ shares of land cover. Grass, gardens, roofs and water are not in the published m
 | Path | What |
 |---|---|
 | `data/heat_hexagons.geojson`, `.csv` | Each 100 m hexagon: tree and paved shares with each option, the indicative heat with each, and the change |
+| `data/heat_hexagons.topojson`, `heat_hexagons_wkt.csv` | The hexagons for Power BI: TopoJSON for the Shape Map (key `key`), CSV with WKT for Azure Maps |
 | `data/land_cover.geojson` | OpenStreetMap's land cover over the box as Plotlay read it: cover, OSM way id, name, whether it is an open car park |
 | `python/darwin_car_park_heat.ipynb` | Works out every number again from the shares and checks the shares with an overlay of its own |
 | `visuals/` | Pictures from the app |
